@@ -1,3 +1,2 @@
-fileA
-fileB
-fileC
+i am master
+payment
